@@ -1,0 +1,2860 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Ella Dela Cruz of TWR Properties Inc.</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="logo">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/twr%20logo.png" alt="TWR Logo">
+    <h2>Ella Dela Cruz of TWR Properties Inc.</h2>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#hiring">Careers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+
+    <div class="menu-toggle" id="menuToggle">
+      ☰
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bg.png" alt="Modern House">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h1>Find Your Dream Home</h1>
+      <p>
+        Discover curated listings and neighborhoods
+        designed for modern living.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= FEATURED PROPERTIES ================= -->
+  <section class="properties" id="properties">
+
+    <div class="section-title">
+      <h2>Featured Properties</h2>
+    </div>
+
+    <div class="property-filter">
+
+    <button class="filter-btn active"
+        onclick="filterProperties('all', this)">
+        All
+    </button>
+
+    <button class="filter-btn"
+        onclick="filterProperties('bulacan', this)">
+        Bulacan
+    </button>
+
+    <button class="filter-btn"
+        onclick="filterProperties('pampanga', this)">
+        Pampanga
+    </button>
+
+</div>
+
+    <div class="property-grid">
+
+      <div class="property-card" data-location="bulacan">
+        <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/asian.jpg" alt="">
+        <div class="property-info">
+          <h3>Asian Land - Grand Royale/Dream Crest</h3>
+          <p>📍 Malolos, Bulacan</p>
+          <button onclick="openAsianModal()">View Details</button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+
+        </div>
+      </div>
+
+      <div class="property-card" data-location="bulacan">
+        <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20buena%20cover.jpg" alt="Asian Land - Casa Buena">
+
+        <div class="property-info">
+            <h3>Asian Land - Casa Buena De Pulilan</h3>
+            <p>📍Pulilan, Bulacan</p>
+
+            <button onclick="openCasaBuenaModal()">
+            View Details
+            </button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+        </div>
+        </div>
+
+      <div class="property-card" data-location="bulacan">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/evara/evara.jpg" alt="Evara">
+
+    <div class="property-info">
+        <h3>Evara</h3>
+        <p>📍 Malolos, Bulacan</p>
+
+        <button onclick="openEvaraModal()">
+            View Details
+        </button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+        </div>
+</div>
+
+      <div class="property-card" data-location="bulacan">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods.jpg" alt="Greenwoods">
+
+    <div class="property-info">
+
+        <h3>Greenwoods</h3>
+
+        <p>📍 Paombong, Bulacan</p>
+
+        <button onclick="openGreenwoodsModal()">
+            View Details
+        </button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+        </div>
+
+</div>
+
+      <div class="property-card" data-location="bulacan">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/wellford.jpg" alt="Wellford Homes">
+
+    <div class="property-info">
+        <h3>Wellford Homes</h3>
+        <p>📍 Malolos, Bulacan</p>
+
+        <button onclick="openWellfordModal()">
+            View Details
+        </button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+        </div>
+</div>
+
+      <div class="property-card" data-location="bulacan pampanga">
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia.jpg" alt="">
+  <div class="property-info">
+    <h3>Amaia Scapes</h3>
+    <p>📍 Bulacan & Pampanga</p>
+
+    <button onclick="openAmaiaLocationModal()">
+      View Details
+    </button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+        </div>
+</div>
+
+      <div class="property-card" data-location="bulacan">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/garden%20groove.png" alt="">
+
+    <div class="property-info">
+
+        <h3>Garden Groove</h3>
+
+        <p>📍 Calumpit, Bulacan</p>
+
+        <button onclick="openGardenModal()">
+            View Details
+        </button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+        </div>
+
+</div>
+
+<!-- ================= MINALIN PAMPANGA ================= -->
+
+<div class="property-card" data-location="pampanga">
+
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/highview%20cover.png" alt="Minalin Pampanga">
+
+  <div class="property-info">
+
+    <h3>Highview Residences</h3>
+
+    <p>📍 Minalin, Pampanga</p>
+
+    <button onclick="openMinalinModal()">
+      View Details
+    </button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+        </div>
+
+</div>
+
+<!-- ================= OVIALAND ANARA ================= -->
+
+<div class="property-card" data-location="bulacan">
+
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/anara/anara%20cover.png" alt="Ovialand Anara Enclave">
+
+  <div class="property-info">
+
+    <h3>Ovialand Anara</h3>
+
+    <p>📍 Baliwag, Bulacan</p>
+
+    <button onclick="openAnaraModal()">
+      View Details
+    </button>
+
+    <a
+      href="https://www.facebook.com/PremierLuxeHomesPH"
+      target="_blank"
+      class="messenger-link">
+      💬 Message me for more information
+    </a>
+
+  </div>
+
+</div>
+
+<!-- ================= OVIALAND SERIYA ================= -->
+
+<div class="property-card" data-location="bulacan">
+
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/seriya/seriya%20cover.png" alt="Ovialand Seriya Mansion Duplex">
+
+  <div class="property-info">
+
+    <h3>Ovialand Seriya</h3>
+
+    <p>📍 Baliwag, Bulacan</p>
+
+    <button onclick="openSeriyaModal()">
+      View Details
+    </button>
+
+    <a
+      href="https://www.facebook.com/PremierLuxeHomesPH"
+      target="_blank"
+      class="messenger-link">
+      💬 Message me for more information
+    </a>
+
+  </div>
+
+</div>
+
+<!-- ================= MINALIN UNITS MODAL ================= -->
+
+<div class="modal" id="minalinModal">
+
+  <div class="modal-content">
+
+    <span class="close-btn"
+      onclick="closeMinalinModal()">&times;</span>
+
+    <h2>Highview Residences Units</h2>
+
+    <div class="unit-grid">
+
+    
+
+
+      <!-- ================= ASHLEY SINGLE ATTACHED ================= -->
+
+      <div class="unit-card">
+
+        <img
+          src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/ashley%20cover.png"
+          alt="Ashley Single Attached">
+
+        <h3>Ashley Single Attached</h3>
+
+        <p>
+          House & Lot
+        </p>
+
+        <div class="unit-buttons">
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Ashley Single Attached Video Tour',
+                            'https://www.youtube.com/embed/gDkllauI0eA'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+        </div>
+
+      </div>
+
+            <!-- ================= ZARA DUPLEX ================= -->
+
+      <div class="unit-card">
+
+        <img
+          src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/zara%20duplex%20cover.png"
+          alt="Zara Duplex">
+
+        <h3>Zara Duplex</h3>
+
+        <p>
+          House & Lot
+        </p>
+
+        <div class="unit-buttons">
+
+    
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Zara Duplex Video Tour',
+                            'https://www.youtube.com/embed/nUR4OjUxoOo'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+        </div>
+
+      </div>
+
+      <!-- ================= ZARA TOWNHOUSE ================= -->
+
+      <div class="unit-card">
+
+        <img
+          src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/zara%20townhouse%20cover.png"
+          alt="Zara Townhouse">
+
+        <h3>Zara Townhouse</h3>
+
+        <p>
+          House & Lot
+        </p>
+
+        <div class="unit-buttons">
+
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Zara Townhouse Video Tour',
+                            'https://www.youtube.com/embed/ZzXk2RhAkBk'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<!-- ================= OVIALAND ANARA UNITS ================= -->
+
+<div class="modal" id="anaraModal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeAnaraModal()">&times;</span>
+    <h2>Ovialand Anara Units</h2>
+
+    <div class="unit-grid">
+      <div class="unit-card">
+        <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/anara/enclave%20cover.jpg" alt="Anara Enclave">
+        <h3>Enclave</h3>
+        <p>House &amp; Lot</p>
+
+        <div class="unit-buttons">
+          <button class="unit-btn" onclick="openAnaraGallery()">
+            🏡 Unit Interior
+          </button>
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Anara Enclave Video Tour',
+                            'https://www.youtube.com/embed/BhLgpEWNyzg'
+                        )">
+                        🎥 Video Tour
+                    </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= OVIALAND SERIYA UNITS ================= -->
+
+<div class="modal" id="seriyaModal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeSeriyaModal()">&times;</span>
+    <h2>Ovialand Seriya Units</h2>
+
+    <div class="unit-grid">
+      <div class="unit-card">
+        <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/seriya/seriya%20mansion%20cover.png" alt="Seriya Mansion Duplex">
+        <h3>Mansion Duplex</h3>
+        <p>House &amp; Lot</p>
+
+        <div class="unit-buttons">
+          <button class="unit-btn" onclick="openSeriyaGallery()">
+            🏡 Unit Interior
+          </button>
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Seriya Mansion Duplex Video Tour',
+                            'https://www.youtube.com/embed/oyoENnOthlA'
+                        )">
+                        🎥 Video Tour
+                    </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= OVIALAND INTERIORS ================= -->
+
+<div class="gallery-modal" id="anaraGallery">
+  <div class="gallery-content">
+    <span class="close-btn" onclick="closeAnaraGallery()">&times;</span>
+    <h2>Anara Enclave Unit Interior</h2>
+    <div class="gallery-grid">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/anara/enclave%20full%201st%20floor.jpg" alt="Anara Enclave first floor">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/anara/enclave%20kitchen.jpg" alt="Anara Enclave kitchen">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/anara/enclave%20room.jpg" alt="Anara Enclave bedroom">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/anara/enclave%20stairs.jpg" alt="Anara Enclave stairs">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/anara/enclave%20toilet.jpg" alt="Anara Enclave bathroom">
+    </div>
+  </div>
+</div>
+
+<div class="gallery-modal" id="seriyaGallery">
+  <div class="gallery-content">
+    <span class="close-btn" onclick="closeSeriyaGallery()">&times;</span>
+    <h2>Seriya Mansion Duplex Unit Interior</h2>
+    <div class="gallery-grid">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/seriya/seriya%20living.jpg" alt="Seriya Mansion Duplex living area">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/seriya/seriya%20dining.jpg" alt="Seriya Mansion Duplex dining area">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/seriya/seriya%20room1.jpg" alt="Seriya Mansion Duplex bedroom">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/seriya/seriya%20room2.jpg" alt="Seriya Mansion Duplex bedroom">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/seriya/seriya%20toilet.jpg" alt="Seriya Mansion Duplex bathroom">
+    </div>
+  </div>
+</div>
+
+<!-- ================= CASA BUENA MODAL ================= -->
+
+<div class="modal" id="casaBuenaModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+            onclick="closeCasaBuenaModal()">
+            &times;
+        </span>
+
+        <h2>Asian Land - Casa Buena Units</h2>
+
+        <div class="unit-grid">
+
+
+            <!-- ================= CASA ALESSA ================= -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alessa/alessa%20cover.jpg"
+                    alt="Casa Alessa">
+
+                <h3>Casa Alessa</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openCasaAlessaGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Casa Alessa Video Tour',
+                            'https://www.youtube.com/embed/0tdgIjeoHP4'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= CASA ARIANA ================= -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20ariana/ariana%20cover.jpg"
+                    alt="Casa Ariana">
+
+                <h3>Casa Ariana</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openCasaArianaGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Casa Ariana Video Tour',
+                            'https://www.youtube.com/embed/JdhB0k_DiHE'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= CASA NATALIA ================= -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20natalia/natalia%20cover.jpg"
+                    alt="Casa Natalia">
+
+                <h3>Casa Natalia</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openCasaNataliaGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Casa Natalia Video Tour',
+                            'https://www.youtube.com/embed/hS_N2z-I6dg'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= CASA PERLA ================= -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20perla/perla%20cover.jpg"
+                    alt="Casa Perla">
+
+                <h3>Casa Perla</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openCasaPerlaGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Casa Perla Video Tour',
+                            'https://www.youtube.com/embed/yXJr5i65adM'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                </div>
+
+            </div>
+
+
+<!-- ================= CASA FELINA ================= -->
+
+<div class="unit-card">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20felina/casa%20felina%20cover.jpg"
+         alt="Casa Felina">
+
+    <h3>Casa Felina</h3>
+
+    <p>House & Lot</p>
+
+    <div class="unit-buttons">
+
+        <button onclick="openCasaFelizaGallery()">
+            🏡 Unit Interior
+        </button>
+
+        <button
+            type="button"
+            class="unit-btn"
+            onclick="openVideoModal(
+                'Casa Felina Video Tour',
+                'https://www.youtube.com/embed/3sJRUsVStTc'
+            )">
+            🎥 Video Tour
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CASA ALICIA ================= -->
+
+<div class="unit-card">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alicia/casa%20alicia%20cover.png"
+         alt="Casa Alicia">
+
+    <h3>Casa Alicia</h3>
+
+    <p>House & Lot</p>
+
+    <div class="unit-buttons">
+
+        <button onclick="openCasaAliciaGallery()">
+            🏡 Unit Interior
+        </button>
+
+        <button
+            type="button"
+            class="unit-btn"
+            onclick="openVideoModal(
+                'Casa Alicia Video Tour',
+                'https://www.youtube.com/embed/p-v58FkdLSM'
+            )">
+            🎥 Video Tour
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CASA OLIVIA ================= -->
+
+<div class="unit-card">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20olivia/casa%20olivia%20cover.jpg"
+         alt="Casa Olivia">
+
+    <h3>Casa Olivia</h3>
+
+    <p>House & Lot</p>
+
+    <div class="unit-buttons">
+
+        <button onclick="openCasaOliviaGallery()">
+            🏡 Unit Interior
+        </button>
+
+        <button
+            type="button"
+            class="unit-btn"
+            onclick="openVideoModal(
+                'Casa Olivia Video Tour',
+                'https://www.youtube.com/embed/V0mOJ3w18ZQ'
+            )">
+            🎥 Video Tour
+        </button>
+
+    </div>
+
+</div>
+
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= 5R MODAL ================= -->
+
+<div class="modal" id="fiveRModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+            onclick="close5RModal()">&times;</span>
+
+        <h2>5R Properties Units</h2>
+
+        <div class="unit-grid">
+
+            <div class="unit-card">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/dogwood/dogwood%20cover.jpg">
+
+    <h3>Dogwood</h3>
+
+    <p>
+        House & Lot
+    </p>
+
+    <div class="unit-buttons">
+
+        <button class="unit-btn"
+            onclick="openDogwoodGallery()">
+
+            🏡 Unit Interior
+
+        </button>
+
+        
+<button type="button" class="unit-btn"
+    onclick="openVideoModal(
+        'Dogwood Video Tour',
+        'https://www.youtube.com/embed/PoDChd2v3no'
+    )">
+    🎥 Video Tour
+</button>
+
+
+    </div>
+
+</div>
+
+            
+<div class="unit-card">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/esia/esia%20cover.jpeg">
+
+    <h3>Esia</h3>
+
+    <p>House &amp; Lot</p>
+
+    <div class="unit-buttons">
+
+        <button class="unit-btn"
+            onclick="openEsiaGallery()">
+            🏡 Unit Interior
+        </button>
+
+
+<button
+    type="button"
+    class="unit-btn"
+    onclick="openVideoModal(
+        'Esia Video Tour',
+        'https://www.youtube.com/embed/dF84qwADQtQ'
+    )">
+    🎥 Video Tour
+</button>
+
+
+    </div>
+
+</div>
+
+
+            <div class="unit-card">
+
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/clara/clara%20cover.png">
+
+    <h3>Clara</h3>
+
+    <p>House & Lot</p>
+
+    <div class="unit-buttons">
+
+        <button class="unit-btn"
+            onclick="openClaraGallery()">
+            🏡 Unit Interior
+        </button>
+
+    
+
+    </div>
+
+</div>
+
+<!-- ================= BRISA - MODERN MINIMALIST ================= -->
+<div class="unit-card">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20minimalist/BRISA%20MODERN%20COVER.jpg"
+         alt="Brisa - Modern Minimalist">
+
+    <h3>Brisa - Modern Minimalist</h3>
+    <p>House & Lot</p>
+
+    <div class="unit-buttons">
+        <button class="unit-btn"
+            onclick="openBrisaModernGallery()">
+            🏡 Unit Interior
+        </button>
+
+        <button class="unit-btn"
+            onclick="openVideoModal(
+                'Brisa Modern Minimalist Video Tour',
+                'videos/brisa minimalist showcase.MOV'
+            )">
+            🎥 Video Tour
+        </button>
+
+    </div>
+</div>
+
+
+<!-- ================= BRISA - NERO ================= -->
+<div class="unit-card">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20nero/BRISA%20NERO%20COVER.jpg"
+         alt="Brisa - Nero">
+
+    <h3>Brisa - Nero</h3>
+    <p>House & Lot</p>
+
+    <div class="unit-buttons">
+        <button class="unit-btn"
+            onclick="openBrisaNeroGallery()">
+            🏡 Unit Interior
+        </button>
+
+    
+    </div>
+</div>
+
+
+<!-- ================= BRISA - STRATA ================= -->
+<div class="unit-card">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20strata/BRISA%20STRATA%20COVER.jpg"
+         alt="Brisa - Strata">
+
+    <h3>Brisa - Strata</h3>
+    <p>House & Lot</p>
+
+    <div class="unit-buttons">
+        <button class="unit-btn"
+            onclick="openBrisaStrataGallery()">
+            🏡 Unit Interior
+        </button>
+
+        <button class="unit-btn"
+            onclick="openVideoModal(
+                'Brisa Strata Video Tour',
+                'videos/brisa strata showcase.mp4'
+            )">
+            🎥 Video Tour
+        </button>
+
+    </div>
+</div>
+
+
+<!-- ================= BRISA - SOLENNE ================= -->
+<div class="unit-card">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20solenne/BRISA%20SOLENNE%20COVER.jpg"
+         alt="Brisa - Solenne">
+
+    <h3>Brisa - Solenne</h3>
+    <p>House & Lot</p>
+
+    <div class="unit-buttons">
+        <button class="unit-btn"
+            onclick="openBrisaSolenneGallery()">
+            🏡 Unit Interior
+        </button>
+
+    
+    </div>
+</div>
+
+            
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= BRISA - MODERN MINIMALIST GALLERY ================= -->
+<div class="gallery-modal" id="brisaModernGallery">
+    <div class="gallery-content">
+
+        <span class="close-btn"
+              onclick="closeBrisaModernGallery()">
+            &times;
+        </span>
+
+        <h2>Brisa - Modern Minimalist Unit Interior</h2>
+
+        <div class="gallery-grid">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20minimalist/BRISA-MINIMALIST%20PLAN.jpg"
+                 alt="Brisa Modern Minimalist Living Room">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20minimalist/BRISA-MINIMALIST%20LIVING.jpg"
+                 alt="Brisa Modern Minimalist Bedroom">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20minimalist/BRISA-MINIMALIST%20DINING.jpg"
+                 alt="Brisa Modern Minimalist Toilet and Bath">
+
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ================= BRISA - NERO GALLERY ================= -->
+<div class="gallery-modal" id="brisaNeroGallery">
+    <div class="gallery-content">
+
+        <span class="close-btn"
+              onclick="closeBrisaNeroGallery()">
+            &times;
+        </span>
+
+        <h2>Brisa - Nero Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20nero/BRISA-NERO%20LIVING.jpg"
+                 alt="Brisa Nero Dining Area">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20nero/BRISA-NERO%20DINING.jpg"
+                 alt="Brisa Nero Kitchen">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20nero/BRISA-NERO%20KITCHEN.jpg"
+                 alt="Brisa Nero Bedroom">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20nero/BRISA-NERO%20TOILET.jpg"
+                 alt="Brisa Nero Toilet and Bath">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20nero/BRISA-NERO%20BEDROOM.jpg"
+                 alt="Brisa Nero Interior">
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ================= BRISA - STRATA GALLERY ================= -->
+<div class="gallery-modal" id="brisaStrataGallery">
+    <div class="gallery-content">
+
+        <span class="close-btn"
+              onclick="closeBrisaStrataGallery()">
+            &times;
+        </span>
+
+        <h2>Brisa - Strata Unit Interior</h2>
+
+        <div class="gallery-grid">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20strata/BRISA-STRATA%20LIVING.jpg"
+                 alt="Brisa Strata Living Room">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20strata/BRISA-STRATA%20DINING.jpg"
+                 alt="Brisa Strata Dining Area">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20strata/BRISA-STRATA%20KITCHEN.jpg"
+                 alt="Brisa Strata Kitchen">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20strata/BRISA-STRATA%20BEDROOM.jpg"
+                 alt="Brisa Strata Bedroom">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20strata/BRISA-STRATA%20TOILET.jpg"
+                 alt="Brisa Strata Toilet and Bath">
+
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ================= BRISA - SOLENNE GALLERY ================= -->
+<div class="gallery-modal" id="brisaSolenneGallery">
+    <div class="gallery-content">
+
+        <span class="close-btn"
+              onclick="closeBrisaSolenneGallery()">
+            &times;
+        </span>
+
+        <h2>Brisa - Solenne Unit Interior</h2>
+
+        <div class="gallery-grid">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20solenne/BRISA-SOLENNE%20LIVING.jpg"
+                 alt="Brisa Solenne Living Room">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20solenne/BRISA-SOLENNE%20DINING.jpg"
+                 alt="Brisa Solenne Dining Area">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20solenne/BRISA-SOLENNE%20KITCHEN.jpg"
+                 alt="Brisa Solenne Kitchen">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20solenne/BRISA-SOLENNE%20BEDROOM.jpg"
+                 alt="Brisa Solenne Bedroom">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/brisa%20solenne/BRISA-SOLENNE%20TOILET.jpg"
+                 alt="Brisa Solenne Toilet and Bath">
+
+        </div>
+
+    </div>
+</div>
+
+<!-- ================= CASA ALESSA GALLERY ================= -->
+
+<div class="gallery-modal" id="casaAlessaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeCasaAlessaGallery()">
+            &times;
+        </span>
+
+        <h2>Casa Alessa Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alessa/Casa%20Alessa-Living.png" alt="Casa Alessa Living Room">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alessa/Casa%20Alessa-Dining.png" alt="Casa Alessa Dining Area">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alessa/Casa%20Alessa-room1.png" alt="Casa Alessa Kitchen">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alessa/Casa%20Alessa-room2.png" alt="Casa Alessa Toilet and Bath">
+        
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= CASA ARIANA GALLERY ================= -->
+
+<div class="gallery-modal" id="casaArianaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeCasaArianaGallery()">
+            &times;
+        </span>
+
+        <h2>Casa Ariana Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20ariana/Casa%20Ariana-Living.png" alt="Casa Ariana Living Room">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20ariana/Casa%20Ariana-Dining.png" alt="Casa Ariana Dining Area">
+             <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20ariana/Casa%20Ariana-TB.png" alt="Casa Ariana Toilet and Bath">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20ariana/Casa%20Ariana-BD1.png" alt="Casa Ariana Kitchen">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20ariana/Casa%20Ariana-BD2.png" alt="Casa Ariana Toilet and Bath">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= CASA NATALIA GALLERY ================= -->
+
+<div class="gallery-modal" id="casaNataliaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeCasaNataliaGallery()">
+            &times;
+        </span>
+
+        <h2>Casa Natalia Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20natalia/Casa%20Natalia-Living.png" alt="Casa Natalia Living Room">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20natalia/Casa%20Natalia-Dining.png" alt="Casa Natalia Dining Area">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20natalia/Casa%20Natalia-Kitchen.png" alt="Casa Natalia Kitchen"> 
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20natalia/Casa%20Natalia-BD1.png" alt="Casa Natalia Toilet and Bath">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20natalia/Casa%20Natalia-BD2.png" alt="Casa Natalia Stairs">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= CASA PERLA GALLERY ================= -->
+
+<div class="gallery-modal" id="casaPerlaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeCasaPerlaGallery()">
+            &times;
+        </span>
+
+        <h2>Casa Perla Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20perla/Casa%20Perla-Living.png" alt="Casa Perla Living Room">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20perla/Casa%20Perla-Kitchen.png" alt="Casa Perla Kitchen">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20perla/Casa%20Perla-BD1.png" alt="Casa Perla Toilet and Bath">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20perla/Casa%20Perla-BD2.png" alt="Casa Perla Stairs">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CASA FELINA GALLERY ================= -->
+
+<div class="gallery-modal" id="casaFelizaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+              onclick="closeCasaFelizaGallery()">
+            &times;
+        </span>
+
+        <h2>Casa Felina Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20felina/IMG_5248.jpg"
+                 alt="Casa Feliza Living Room">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20felina/IMG_5243.jpg"
+                 alt="Casa Feliza Bedroom">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20felina/IMG_5245.jpg"
+                 alt="Casa Feliza Bathroom">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CASA ALICIA GALLERY ================= -->
+
+<div class="gallery-modal" id="casaAliciaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+              onclick="closeCasaAliciaGallery()">
+            &times;
+        </span>
+
+        <h2>Casa Alicia Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alicia/casa%20alicia-living.png"
+                 alt="Casa Alicia Living Room">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alicia/casa%20alicia-kitchen.png"
+                 alt="Casa Alicia Dining Area">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20alicia/casa%20alicia-bedroom.png"
+                 alt="Casa Alicia Bedroom">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CASA OLIVIA GALLERY ================= -->
+
+<div class="gallery-modal" id="casaOliviaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+              onclick="closeCasaOliviaGallery()">
+            &times;
+        </span>
+
+        <h2>Casa Olivia Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20olivia/casaolivia-living.jpg"
+                 alt="Casa Olivia Living Room">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20olivia/casaolivia-dining.jpg"
+                 alt="Casa Olivia Dining Area">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/casa%20olivia/casaolivia-bedroom.jpg"
+                 alt="Casa Olivia Bedroom">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= 5R UNIT GALLERIES ================= -->
+
+<!-- DOGWOOD GALLERY -->
+<div class="gallery-modal" id="dogwoodGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeDogwoodGallery()">&times;</span>
+
+        <h2>Dogwood Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/dogwood/living-dogwood.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/dogwood/dining-dogwood.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/dogwood/toilet-dogwood.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/dogwood/bedroom1-dogwood.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/dogwood/bedroom2-dogwood.png">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= ESIA GALLERY ================= -->
+
+<div class="gallery-modal" id="esiaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeEsiaGallery()">&times;</span>
+
+        <h2>Esia Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/esia/living-esia.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/esia/dining-esia.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/esia/room1-esia.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/esia/room2-esia.png">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= CLARA GALLERY ================= -->
+
+<div class="gallery-modal" id="claraGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeClaraGallery()">&times;</span>
+
+        <h2>Clara Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/clara/living-clara.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/clara/kitchen-clara.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/clara/bedroom-clara.png">
+            
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= BRISA GALLERY ================= -->
+
+<div class="gallery-modal" id="brisaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeBrisaGallery()">&times;</span>
+
+        <h2>Brisa Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="img/brisa1.jpg" alt="Brisa Living Room">
+            <img src="img/brisa2.jpg" alt="Brisa Dining Area">
+            <img src="img/brisa3.jpg" alt="Brisa Kitchen">
+            <img src="img/brisa4.jpg" alt="Brisa Toilet and Bath">
+            <img src="img/brisa5.jpg" alt="Brisa Stairs">
+            <img src="img/brisa6.jpg" alt="Brisa Bedroom">
+            <img src="img/brisa7.jpg" alt="Brisa Exterior">
+            <img src="img/brisa8.jpg" alt="Brisa Interior">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="property-card" data-location="bulacan">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/5r%20cover.jpg" alt="5R Properties">
+
+    <div class="property-info">
+        <h3>Plaridel Heights 5R</h3>
+        <p>📍 Plaridel, Bulacan</p>
+
+        <button onclick="open5RModal()">
+            View Details
+        </button>
+
+            <a
+                href="https://www.facebook.com/PremierLuxeHomesPH"
+                target="_blank"
+                class="messenger-link">
+                💬 Message me for more information
+            </a>
+    </div>
+</div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= GREENWOODS UNITS ================= -->
+
+<div class="modal" id="greenwoodsModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+              onclick="closeGreenwoodsModal()">
+            &times;
+        </span>
+
+        <h2>Greenwoods Units</h2>
+
+        <div class="unit-grid">
+
+            <!-- ARIA -->
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/aria%20cover.jpg" alt="Aria">
+
+                <h3>Aria</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openAriaGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                
+
+                </div>
+
+            </div>
+
+
+            <!-- BELLA -->
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/bella%20cover.jpg" alt="Bella">
+
+                <h3>Bella</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openBellaGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                
+
+                </div>
+
+            </div>
+
+
+            <!-- MAGNOLIA -->
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/magnolia%20cover.jpg" alt="Magnolia">
+
+                <h3>Magnolia</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openMagnoliaGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                
+
+                </div>
+
+            </div>
+
+
+            <!-- IRISH -->
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/irish%20cover.jpg" alt="Irish">
+
+                <h3>Irish</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openIrishGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                
+
+                </div>
+
+            </div>
+
+
+            <!-- DAPHNE -->
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/daphne%20cover.jpg" alt="Daphne">
+
+                <h3>Daphne</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openDaphneGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+  
+</div>
+
+<!-- ================= GREENWOODS - ARIA GALLERY ================= -->
+
+<div class="modal" id="ariaGallery">
+
+    <div class="modal-content gallery-modal-content">
+
+        <span class="close-btn"
+              onclick="closeAriaGallery()">
+            &times;
+        </span>
+
+        <h2>Aria Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/Aria%20Sample%20Interior.jpg" alt="Aria Living Room">
+        
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= GREENWOODS - BELLA GALLERY ================= -->
+
+<div class="modal" id="bellaGallery">
+
+    <div class="modal-content gallery-modal-content">
+
+        <span class="close-btn"
+              onclick="closeBellaGallery()">
+            &times;
+        </span>
+
+        <h2>Bella Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/Bella%20Interior%201.jpg" alt="Bella Living Room">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/Bella%20Interior%202.jpg" alt="Bella Dining Area">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= GREENWOODS - MAGNOLIA GALLERY ================= -->
+
+<div class="modal" id="magnoliaGallery">
+
+    <div class="modal-content gallery-modal-content">
+
+        <span class="close-btn"
+              onclick="closeMagnoliaGallery()">
+            &times;
+        </span>
+
+        <h2>Magnolia Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/Magnolia%20Bedroom%201.jpg" alt="Magnolia Living Room">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/Magnolia%20Bedroom%202.jpg" alt="Magnolia Dining Area">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= GREENWOODS - IRISH GALLERY ================= -->
+
+<div class="modal" id="irishGallery">
+
+    <div class="modal-content gallery-modal-content">
+
+        <span class="close-btn"
+              onclick="closeIrishGallery()">
+            &times;
+        </span>
+
+        <h2>Irish Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/Irish%20Interior.jpg" alt="Irish Living Room">
+    
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= GREENWOODS - DAPHNE GALLERY ================= -->
+
+<div class="modal" id="daphneGallery">
+
+    <div class="modal-content gallery-modal-content">
+
+        <span class="close-btn"
+              onclick="closeDaphneGallery()">
+            &times;
+        </span>
+
+        <h2>Daphne Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/Daphne%20Interior%201.jpg" alt="Daphne Living Room">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/greenwoods/Daphne%20Interior%202.jpg" alt="Daphne Dining Area">
+        
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="modal" id="asianModal">
+
+  <div class="modal-content">
+
+    <span class="close-btn" onclick="closeAsianModal()">&times;</span>
+
+    <h2>Asian Land Units</h2>
+    
+
+    <div class="unit-grid">
+
+    <!-- ================= ANNIKA ================= -->
+
+<div class="unit-card">
+
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/annika/annika%20cover.jpg" alt="Annika">
+
+  <h3>Annika</h3>
+
+  <p>
+    2 Bedrooms • 2 Bathrooms • 40 Sq m
+  </p>
+
+  <div class="unit-buttons">
+
+    <!-- UNIT INTERIOR -->
+    <button
+      class="unit-btn"
+      onclick="openAnnikaGallery()">
+      🏡 Unit Interior
+    </button>
+
+    <!-- VIDEO TOUR -->
+    <button
+    type="button"
+    class="unit-btn"
+    onclick="openVideoModal(
+        'Annika Video Tour',
+        'https://www.youtube.com/embed/51lkfXdCmyQ'
+    )">
+    🎥 Video Tour
+</button>
+
+  </div>
+
+</div>
+
+      <div class="unit-card" onclick="openFreyaGallery()">
+    <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/freya.png" alt="">
+    <h3>Freya</h3>
+    <p>2 Bedrooms • 2 Bathroom • 52 Sq m</p>
+
+    <div class="unit-buttons">
+
+<button onclick="openFreyaGallery()">
+🏡 Unit Interior
+</button>
+
+<button
+    type="button"
+    class="unit-btn"
+    onclick="openVideoModal(
+        'Freya Video Tour',
+        'https://www.youtube.com/embed/Wop8cijnscE'
+    )">
+    🎥 Video Tour
+</button>
+
+</div>
+    
+    </div>
+
+
+      <div class="unit-card" onclick="openLouisaGallery()">
+        <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/louisa/louisa%20cover.png" alt="">
+        <h3>Louisa</h3>
+        <p>3 Bedrooms • 2 Bathrooms • 67 Sq m</p>
+
+        <div class="unit-buttons">
+
+<button onclick="openLouisaGallery()">
+🏡 Unit Interior
+</button>
+
+<button
+    type="button"
+    class="unit-btn"
+    onclick="openVideoModal(
+        'Louisa Video Tour',
+        'https://www.youtube.com/embed/bYQmOmHrmS8'
+    )">
+    🎥 Video Tour
+</button>
+
+</div>
+
+      </div>
+
+      <div class="unit-card" onclick="openSashaGallery()">
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/sasha/sasha.jpg" alt="">
+  <h3>Sasha</h3>
+  <p>3 Bedrooms • 3 Bathrooms • 96 Sq m</p>
+
+     <div class="unit-buttons">
+
+<button onclick="openSashaGallery()">
+🏡 Unit Interior
+</button>
+
+<button
+    type="button"
+    class="unit-btn"
+    onclick="openVideoModal(
+        'Sasha Video Tour',
+        'https://www.youtube.com/embed/-J4p31QVwuU'
+    )">
+    🎥 Video Tour
+</button>
+
+</div>
+</button>
+</div>
+
+<!-- ================= MALIA ================= -->
+
+<div class="unit-card">
+
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/malia/malia%20cover.jpg" alt="Malia">
+
+  <h3>Malia</h3>
+
+  <p>House & Lot</p>
+
+  <div class="unit-buttons">
+
+    <button
+      class="unit-btn"
+      onclick="openMaliaGallery()">
+      🏡 Unit Interior
+    </button>
+
+  </div>
+
+</div>
+
+
+<!-- ================= NAYANA ================= -->
+
+<div class="unit-card">
+
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/nayana/nayana%20cover.jpg" alt="Nayana">
+
+  <h3>Nayana</h3>
+
+  <p>House & Lot</p>
+
+  <div class="unit-buttons">
+
+    <button
+      class="unit-btn"
+      onclick="openNayanaGallery()">
+      🏡 Unit Interior
+    </button>
+
+  </div>
+
+</div>
+
+
+<!-- ================= THALIA ================= -->
+
+<div class="unit-card">
+
+  <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/thalia/thalia%20cover.png" alt="Thalia">
+
+  <h3>Thalia</h3>
+
+  <p>House & Lot</p>
+
+  <div class="unit-buttons">
+
+    <button
+      class="unit-btn"
+      onclick="openThaliaGallery()">
+      🏡 Unit Interior
+    </button>
+
+  </div>
+
+</div>
+
+
+</div>
+
+    </div>
+
+  </div>
+
+  <!-- ================= EVARA MODAL ================= -->
+
+<div class="modal" id="evaraModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn" onclick="closeEvaraModal()">&times;</span>
+
+        <h2>Evara Unit</h2>
+
+        <div class="unit-grid">
+
+                    <div class="unit-card">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/evara/evara.jpg" alt="">
+
+            <h3>Evara Dress Townhouse</h3>
+
+            <p>
+                2 Bedrooms • 2 Toilet and Bath
+            </p>
+
+            <div class="unit-buttons">
+
+<button onclick="openEvaraGallery()">
+🏡 Unit Interior
+</button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Evara Video Tour',
+                            'https://www.youtube.com/embed/QCvoMATMKQI'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+</div>
+        </div>
+
+        <div class="unit-grid">
+
+                    <div class="unit-card">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/evara/evara.jpg" alt="">
+
+            <h3>Evara Turnover</h3>
+            
+            <div class="unit-buttons">
+
+                <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Evara Turnover Video Tour',
+                            'https://www.youtube.com/embed/7BPr4GaWtvM'
+                        )">
+                        🎥 Video Tour
+                    </button>
+            </div>
+        </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<!-- ================= ANNIKA GALLERY ================= -->
+
+<div class="gallery-modal" id="annikaGallery">
+
+  <div class="gallery-content">
+
+    <span class="close-btn"
+      onclick="closeAnnikaGallery()">&times;</span>
+
+    <h2>Annika Unit Interior</h2>
+
+    <div class="gallery-grid">
+
+      <img
+        src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/annika/Annika-Living.png"
+        alt="Annika Interior">
+
+      <img
+        src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/annika/Annika-Kitchen.png"
+        alt="Annika Interior">
+
+      <img
+        src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/annika/Annika-BD1.png"
+        alt="Annika Interior">
+
+      <img
+        src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/annika/Annika-BD2.png"
+        alt="Annika Interior">
+
+    </div>
+
+  </div>
+
+</div>
+
+  <!-- ================= FREYA GALLERY MODAL ================= -->
+
+<div class="gallery-modal" id="freyaGallery">
+
+  <div class="gallery-content">
+
+    <span class="close-btn" onclick="closeFreyaGallery()">&times;</span>
+
+    <h2>Freya Unit Interior</h2>
+
+    <div class="gallery-grid">
+
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/living.png" alt="">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/kitchen.png" alt="">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/lababo.png" alt="">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/ext.png" alt="">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/stairs.png" alt="">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/cr.png" alt="">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/bedroom.png" alt="">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/freya/cr%202.png" alt="">
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ================= LOUISA GALLERY MODAL ================= -->
+
+<div class="gallery-modal" id="louisaGallery">
+
+  <div class="gallery-content">
+
+    <span class="close-btn" onclick="closeLouisaGallery()">&times;</span>
+
+    <h2>Louisa Unit Interior</h2>
+
+    <div class="gallery-grid">
+
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/louisa/louisa-living%20room.png" alt="Living Room">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/louisa/louisa-dining.png" alt="Dining Area">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/louisa/louisa-kitchen.png" alt="Kitchen">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/louisa/louisa-toilet1.png" alt="Bathroom">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/louisa/louisa-bedroom1.png" alt="Bedroom">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/louisa/louisa-bedroom2.png" alt="Master Bedroom">
+      
+      
+
+    </div>
+
+  </div>
+
+</div>
+
+<div class="gallery-modal" id="sashaGallery">
+
+  <div class="gallery-content">
+
+    <span class="close-btn" onclick="closeSashaGallery()">&times;</span>
+
+    <h2>Sasha Unit Interior</h2>
+
+    <div class="gallery-grid">
+
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/sasha/sasha-livingroom.png" alt="Living Room">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/sasha/sasha-kitchen.png" alt="Kitchen">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/sasha/sasha-toilet1.png" alt="Bathroom 1">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/sasha/sasha-toilet2.png" alt="Bathroom 2">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/sasha/sasha-bedroom1.png" alt="Bedroom 1">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/sasha/sasha-bedroom2.png" alt="Bedroom 2">
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ================= MALIA GALLERY ================= -->
+
+<div class="gallery-modal" id="maliaGallery">
+
+  <div class="gallery-content">
+
+    <span class="close-btn"
+      onclick="closeMaliaGallery()">&times;</span>
+
+    <h2>Malia Unit Interior</h2>
+
+    <div class="gallery-grid">
+
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/malia/Malia-Living.png" alt="Malia Living Room">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/malia/Malia-Dining.png" alt="Malia Dining Area">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/malia/Malia-Kitchen.png" alt="Malia Kitchen">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/malia/Malia-TB.png" alt="Malia Toilet and Bath">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/malia/Malia-BD1.png" alt="Malia Bedroom">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/malia/Malia-BD2.png" alt="Malia Bedroom">
+
+    
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ================= NAYANA GALLERY ================= -->
+
+<div class="gallery-modal" id="nayanaGallery">
+
+  <div class="gallery-content">
+
+    <span class="close-btn"
+      onclick="closeNayanaGallery()">&times;</span>
+
+    <h2>Nayana Unit Interior</h2>
+
+    <div class="gallery-grid">
+
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/nayana/Nayana-Living.png" alt="Nayana Living Room">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/nayana/Nayana-Dining.png" alt="Nayana Dining Area">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/nayana/Nayana-FA.png" alt="Nayana Kitchen">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/nayana/Nayana-TB.png" alt="Nayana Toilet and Bath">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/nayana/Nayana-BD1.png" alt="Nayana Bedroom">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/nayana/Nayana-BD2.png" alt="Nayana Bedroom">
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ================= THALIA GALLERY ================= -->
+
+<div class="gallery-modal" id="thaliaGallery">
+
+  <div class="gallery-content">
+
+    <span class="close-btn"
+      onclick="closeThaliaGallery()">&times;</span>
+
+    <h2>Thalia Unit Interior</h2>
+
+    <div class="gallery-grid">
+
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/thalia/Thalia2.png" alt="Thalia Living Room">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/thalia/Thalia4.png" alt="Thalia Living Room">
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/thalia/Thalia3.png" alt="Thalia Living Room">
+      
+      
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ================= EVARA GALLERY ================= -->
+
+<div class="gallery-modal" id="evaraGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn" onclick="closeEvaraGallery()">&times;</span>
+
+        <h2>Evara Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/evara/evara-living.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/evara/evara-dining.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/evara/evara-kitchen.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/evara/evara-toilet.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/evara/evara-bedroom.png">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= STA. MARIA INTERIOR ================= -->
+
+<div class="gallery-modal" id="staMariaGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+              onclick="closeStaMariaGallery()">&times;</span>
+
+        <h2>Amaia Scapes Sta. Maria Interior</h2>
+
+        <div class="gallery-grid">
+
+        
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20stamaria/living-amaia.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20stamaria/dining-amaia.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20stamaria/toilet-amaia.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20stamaria/stairs-amaia.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20stamaria/room1-amaia.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20stamaria/room2-amaia.png">
+            
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= CHLOE GALLERY ================= -->
+
+<div class="gallery-modal" id="chloeGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeChloeGallery()">&times;</span>
+
+        <h2>Chloe Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/chloe/chloe%20floor%20plan.png">
+             <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/chloe/chloe%20floor%20plan%202.png">
+
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="gallery-modal" id="bethanyGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeBethanyGallery()">&times;</span>
+
+        <h2>Bethany Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany-living.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany-kitchenExt.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany-toilet1.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany-stairs.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany-room1.JPG">         
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany-toilet2.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany-kitchen.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany-room2.JPG">
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="gallery-modal" id="yvonneGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeYvonneGallery()">&times;</span>
+
+        <h2>Yvonne Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/yvonne/wellford-living.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/yvonne/wellford-kitchen.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/yvonne/wellford-toilet.JPG">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/yvonne/wellford-room.JPG">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= AMAIA LOCATION MODAL ================= -->
+
+
+<div class="modal" id="amaiaLocationModal">
+
+  <div class="modal-content">
+
+    <span class="close-btn"
+      onclick="closeAmaiaLocationModal()">&times;</span>
+
+    <h2>Select Amaia Location</h2>
+
+    <div class="unit-grid">
+
+      <div class="unit-card"
+           onclick="openStaMariaUnits()">
+
+        <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20stamaria/amaia-stamaria.jpg" alt="">
+
+        <h3>Sta. Maria, Bulacan</h3>
+
+      </div>
+
+      <div class="unit-card"
+           onclick="openSanFernandoUnits()">
+
+        <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20sf/amaia-sanfernando.jpg" alt="">
+
+        <h3>San Fernando, Pampanga</h3>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<!-- ================= VIDEO TOUR MODAL ================= -->
+
+<div class="gallery-modal" id="videoModal">
+
+    <div class="gallery-content video-gallery">
+
+        <span class="close-btn"
+              onclick="closeVideoModal()">&times;</span>
+
+        <h2 id="videoTitle">Video Tour</h2>
+
+        <div class="video-wrapper">
+
+            <!-- Para sa local MP4 videos -->
+            <video id="unitVideo" controls style="display: none;">
+                <source id="videoSource" src="" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+
+            <!-- Para sa YouTube videos -->
+            
+            <iframe
+                id="youtubeVideoFrame"
+                src=""
+                referrerpolicy="strict-origin-when-cross-origin"
+                title="Property Video Tour"
+                style="display: none; width: 100%; height: 100%; border: none;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= STA. MARIA MODAL ================= -->
+
+<div class="modal" id="staMariaModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+              onclick="closeStaMariaUnits()">
+            &times;
+        </span>
+
+        <h2>Amaia Scapes Sta. Maria</h2>
+
+        <div class="unit-grid">
+
+            <!-- ================= SINGLE HOME 60 ================= -->
+
+            <div class="unit-card">
+
+                <img
+                    src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20stamaria/amaia-stamaria.jpg"
+                    alt="Amaia Scapes Single Home 60">
+
+                <h3>Single Home 80</h3>
+
+                <p>3 Bedrooms • 2 Toilet &amp; Bath</p>
+
+                <div class="unit-buttons">
+
+                    <button
+                        class="unit-btn"
+                        onclick="openStaMariaGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Amaia Scapes Sta. Maria Video Tour',
+                            'https://www.youtube.com/embed/vO0eS_JIfQ8'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= SAN FERNANDO MODAL ================= -->
+
+<div class="modal" id="sanFernandoModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+              onclick="closeSanFernandoUnits()">
+            &times;
+        </span>
+
+        <h2>Amaia Scapes San Fernando</h2>
+
+        <div class="unit-grid">
+
+            <!-- ================= SINGLE HOME 60 ================= -->
+
+            <div class="unit-card">
+
+                <img
+                    src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20sf/amaia-sanfernando.jpg"
+                    alt="Amaia Scapes San Fernando Single Home 60">
+
+                <h3>Single Home 60</h3>
+
+                <p>3 Bedrooms • 2 Toilet &amp; Bath</p>
+
+                <div class="unit-buttons">
+
+                    <button
+                        class="unit-btn"
+                        onclick="openSanFernandoGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Amaia Scapes San Fernando Video Tour',
+                            'https://www.youtube.com/embed/hZblZUGZCGc'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= SAN FERNANDO INTERIOR ================= -->
+
+<div class="gallery-modal" id="sanFernandoGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeSanFernandoGallery()">&times;</span>
+
+        <h2>Single Home 60 Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20sf/kitchen-amaiaSF.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20sf/dining-amaiaSF.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20sf/toilet1-amaiaSF.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20sf/stairs-amaiaSF.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20sf/room1-amaiaSF.png">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/amaia%20sf/room2-amaiaSF.png">
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="gallery-modal" id="gardenDressedGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeGardenDressedGallery()">&times;</span>
+
+        <h2>Dressed Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="img/dressed1.png">
+            <img src="img/dressed2.png">
+            <img src="img/dressed3.png">
+            <img src="img/dressed4.png">
+            <img src="img/dressed5.png">
+            <img src="img/dressed6.png">
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="gallery-modal" id="gardenBareGallery">
+
+    <div class="gallery-content">
+
+        <span class="close-btn"
+            onclick="closeGardenBareGallery()">&times;</span>
+
+        <h2>Bare Unit Interior</h2>
+
+        <div class="gallery-grid">
+
+            <img src="img/bare1.png">
+            <img src="img/bare2.png">
+            <img src="img/bare3.png">
+            <img src="img/bare4.png">
+            <img src="img/bare5.png">
+            <img src="img/bare6.png">
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= GARDEN GROOVE ================= -->
+
+<div class="modal" id="gardenModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+            onclick="closeGardenModal()">&times;</span>
+
+        <h2>Garden Groove Units</h2>
+
+        <div class="unit-grid">
+
+            <!-- DRESSED -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/garden%20groove.png">
+
+                <div class="property-info">
+
+                    <h3>Dressed Unit</h3>
+
+                    <p>
+                        Complete Finished House
+                    </p>
+
+                    <div class="unit-buttons">
+                        
+
+                        <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Garden Groove Dressed Unit Video Tour',
+                            'https://www.youtube.com/embed/Ql0KssFMvMU'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BARE -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/garden%20groove.png">
+
+                <div class="property-info">
+
+                    <h3>Bare Unit</h3>
+
+                    <p>
+                        Bare Finish House
+                    </p>
+
+                    <div class="unit-buttons">
+
+                        <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Garden Groove Bare Unit Video Tour',
+                            'https://www.youtube.com/embed/teG6Y8lwD0k'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= WELLFORD HOMES MODAL ================= -->
+
+<div class="modal" id="wellfordModal">
+
+    <div class="modal-content">
+
+        <span class="close-btn"
+            onclick="closeWellfordModal()">&times;</span>
+
+        <h2>Wellford Homes Units</h2>
+
+        <div class="unit-grid">
+
+            <!-- Chloe -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/chloe/chloe.jpg" alt="Chloe Unit">
+
+                <h3>Chloe Unit</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openChloeGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                
+
+                </div>
+
+            </div>
+
+            <!-- Bethany -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/bethany/bethany.jpg" alt="Bethany Unit">
+
+                <h3>Bethany Unit</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openBethanyGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Bethany Video Tour',
+                            'https://www.youtube.com/embed/sUnORI6dYDE'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Yvonne -->
+
+            <div class="unit-card">
+
+                <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/yvonne/yvonne.jpg" alt="Yvonne Unit">
+
+                <h3>Yvonne Unit</h3>
+
+                <p>House & Lot</p>
+
+                <div class="unit-buttons">
+
+                    <button onclick="openYvonneGallery()">
+                        🏡 Unit Interior
+                    </button>
+
+                    <button
+                        type="button"
+                        class="unit-btn"
+                        onclick="openVideoModal(
+                            'Yvonne Video Tour',
+                            'https://www.youtube.com/embed/tHUn9s5_X1w'
+                        )">
+                        🎥 Video Tour
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= HIRING SECTION ================= -->
+
+<section class="hiring" id="hiring">
+
+  <div class="hiring-container">
+
+    <div class="hiring-content">
+
+      <span class="hiring-label">JOIN OUR TEAM</span>
+
+      <h2>We're Hiring!</h2>
+
+      <p>
+        Are you passionate about real estate and helping people
+        find their dream home? Join our growing team and build
+        your career with us.
+      </p>
+
+      <div class="hiring-info">
+
+        <div class="hiring-item">
+          <span>💼</span>
+          <div>
+            <h4>Be Part of Our Team</h4>
+            <p>
+              We are looking for motivated and hardworking
+              individuals who are ready to grow with us.
+            </p>
+          </div>
+        </div>
+
+        <div class="hiring-item">
+          <span>📩</span>
+          <div>
+            <h4>Apply Through Email</h4>
+            <p>
+              Send your resume and application directly to our
+              email address.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- REQUIREMENTS IMAGE -->
+            <div class="hiring-requirements">
+                <img
+                    src="https://magnetic-olive-possum.myfilebase.com/ipfs/QmYo5JU9TtN4EHg9DXNXyL9AQtLnCdvqwH59Px9YQ6BAjB"
+                    alt="Real Estate Agent Requirements">
+            </div>
+
+      <a
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=dealflow.twr@gmail.com&su=Job Application - TWR PROPERTIES INC.&body=Dear Hiring Team,%0D%0A%0D%0AI am writing to express my interest in joining TWR Properties Inc. I have attached my resume for your consideration.%0D%0A%0D%0AThank you for your time and consideration.%0D%0A%0D%0ABest regards,%0D%0A[Your Name]"
+        target="_blank"
+        class="apply-btn"
+      >
+        Apply Now
+      </a>
+
+    </div>
+
+    <div class="hiring-image">
+
+      <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/team%20vanguard.jpg" alt="Join Our Team">
+
+    </div>
+
+  </div>
+
+</section>
+
+
+ <!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact" id="contact">
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-info">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Ready to find your dream property?
+                Get in touch with us today and let's make your future home a reality.
+            </p>
+
+            <div class="info-box">
+                <h4>Unit Manager - TWR Properties Inc.</h4>
+                <p>Ella Dela Cruz</p>
+            </div>
+
+            <div class="info-box">
+                <h4>📞 Phone</h4>
+                <p>+63 995 904 6370</p>
+            </div>
+
+            <div class="info-box">
+                <h4>PRC Accreditation Number</h4>
+                <p>0031552</p>
+            </div>
+
+            <div class="info-box">
+                <h4>📍 Address</h4>
+                <p>Bulakan, Bulacan, Philippines</p>
+            </div>
+
+            <div class="info-box">
+                <h4>Facebook Page</h4>
+
+                <p>
+                    <a href="https://www.facebook.com/PremierLuxeHomesPH"
+                       target="_blank">
+                        Ella Dela Cruz of TWR Properties Inc
+                    </a>
+                </p>
+            </div>
+
+
+            <div class="info-box">
+                <h4>✉ Email</h4>
+
+                <p>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dealflow.twr@gmail.com"
+                       target="_blank">
+                        dealflow.twr@gmail.com
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="contact-image">
+            <img src="https://cdn.openinary.dev/b/35bb6e44-d551-47f9-8a0d-b0152a58d5c0/t/contact.jpg" alt="TWR Properties">
+
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>© 2026 Ella Dela Cruz of TWR Properties Inc. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
