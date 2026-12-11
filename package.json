@@ -1,0 +1,14 @@
+{
+  "name": "ella-dela-cruz-twr-properties",
+  "version": "1.0.0",
+  "description": "Landing page of Ella Dela Cruz of TWR Properties Inc.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
