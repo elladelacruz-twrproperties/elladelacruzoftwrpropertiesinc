@@ -184,15 +184,9 @@ body { background:radial-gradient(circle at 85% 20%, rgba(205,181,128,.14), tran
 .unit-card img { transition:transform .45s ease; }
 .unit-card:hover img { transform:scale(1.04); }
 
-@media (max-width:680px) {
-  .hero-content { padding-left:20px; }
-  .property-filter { border-radius:18px; }
-  .filter-btn { flex:1 1 auto; }
-  .hiring::before { top:-205px; right:-220px; }
-  .contact-image { transform:none; }
-  .hiring-item:hover { transform:none; }
-}
 
+
+/* Hiring Requirements */
 .hiring-requirements {
     width: 100%;
     max-width: 500px;
@@ -200,9 +194,9 @@ body { background:radial-gradient(circle at 85% 20%, rgba(205,181,128,.14), tran
 }
 
 .hiring-requirements img {
+    display: block;
     width: 100%;
     height: auto;
-    display: block;
     border-radius: 10px;
 }
 
@@ -213,3 +207,65 @@ body { background:radial-gradient(circle at 85% 20%, rgba(205,181,128,.14), tran
         margin: 20px auto 18px;
     }
 }
+
+/* CONTACT IMAGE - FIXED */
+.contact-image {
+    width: min(100%, 545px);
+    height: auto;
+    justify-self: end;
+    overflow: visible;
+    border-radius: 20px;
+    transform: rotate(1.5deg);
+}
+
+.contact-image img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    object-position: center;
+    border-radius: 20px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .contact-image {
+        width: 100%;
+        max-width: 580px;
+        height: auto;
+        justify-self: start;
+        order: -1;
+        transform: none;
+        overflow: visible;
+    }
+
+    .contact-image img {
+        width: 100%;
+        height: auto !important;
+        aspect-ratio: auto !important;
+        object-fit: contain !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 680px) {
+    .contact-image {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        transform: none;
+    }
+
+    .contact-image img {
+        width: 100%;
+        height: auto !important;
+        aspect-ratio: auto !important;
+        object-fit: contain !important;
+    }
+}
+
+
+
